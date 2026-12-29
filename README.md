@@ -1,9 +1,9 @@
-# داشبورد نوسان طلا — Academy Eghtesadi Hazar
+# داشبورد نوسان طلا — Academy Eghtesadi BETASIGNAL
 <p align="center">
   <img
     src="./academy-eghtesadi-BETASIGNAL-readme.gif"
-    width="100%"
-    alt="Academy Eghtesadi Hazar"
+    width="700"
+    alt="Academy Eghtesadi BETASIGNAL - Gold Dashboard"
   />
 </p>
 داشبورد فارسی واکنش‌گرا برای نمایش نرخ طلای ۱۸ عیار و انس طلا (XAU) با داده API ارزهام.
