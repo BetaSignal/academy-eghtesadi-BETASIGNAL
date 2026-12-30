@@ -2,9 +2,9 @@
 <p align="center">
   <img
     src="./academy-eghtesadi-BETASIGNAL-readme.gif"
-    width="700"
-    alt="Academy Eghtesadi BETASIGNAL - Gold Dashboard"
-  />
+    alt="نمایش پروژه"
+    width="720"
+  >
 </p>
 داشبورد فارسی واکنش‌گرا برای نمایش نرخ طلای ۱۸ عیار و انس طلا (XAU) با داده API ارزهام.
 
