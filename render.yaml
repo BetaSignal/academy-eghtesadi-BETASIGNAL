@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: academy-eghtesadi-hazar
+    name: academy-eghtesadi-betasignal
     runtime: node
     plan: free
     buildCommand: npm install
